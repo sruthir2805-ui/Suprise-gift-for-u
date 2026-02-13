@@ -1,0 +1,61 @@
+body {
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.box {
+  background: white;
+  width: 620px;
+  margin: auto;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.hide { display: none; }
+
+button {
+  padding: 12px 25px;
+  margin: 8px;
+  border: none;
+  border-radius: 25px;
+  background: #ff4b5c;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover { background: #e84393; }
+
+.name {
+  color: #ff2f68;
+  font-size: 36px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px pink; }
+  to { text-shadow: 0 0 20px red; }
+}
+
+/* HEART CELEBRATION */
+.heart {
+  position: absolute;
+  font-size: 30px;
+  animation: burst 1.2s ease-out forwards;
+}
+
+@keyframes burst {
+  from { opacity: 1; transform: translateY(0) scale(1); }
+  to { opacity: 0; transform: translateY(-80px) scale(2); }
+}
+
+.question {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.end { font-size: 20px; color: #e84393; }
+

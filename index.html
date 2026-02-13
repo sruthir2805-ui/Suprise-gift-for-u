@@ -1,0 +1,109 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Valentine Surprise 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PROPOSAL START -->
+<div id="proposal" class="box">
+  <h1>Will you be my Valentine? 💌</h1>
+  <p>This is not just a page… it’s my heart.</p>
+  <button onclick="showStory1()">Yes 💖</button>
+</div>
+
+<!-- STORY 1 -->
+<div id="story1" class="box hide">
+  <h2>How It Started ❤️</h2>
+  <p>I never imagined that one person could slowly become so important to my heart.</p>
+  <p>Without any big promises, without expectations, you became my comfort.</p>
+  <p>Every small moment, every simple talk, stayed with me longer than I expected.</p>
+  <p>This feeling grew quietly, but firmly, inside me.</p>
+  <button onclick="showStory2()">Next 💕</button>
+</div>
+
+<!-- STORY 2 -->
+<div id="story2" class="box hide">
+  <h2>What You Mean To Me 💗</h2>
+  <p>You are the calm in my overthinking, the smile I don’t force, the feeling I don’t want to lose.</p>
+  <p>With you, even silence feels safe. Even distance doesn’t feel empty.</p>
+  <p>I may not say it every time, but you matter to me in ways words can’t explain.</p>
+  <p>Every moment with you feels special and memorable.</p>
+  <button onclick="showCuteProposal()">Next 💞</button>
+</div>
+
+<!-- CUTE PROPOSAL -->
+<div id="cuteProposal" class="box hide">
+  <h1>From My Heart 💍</h1>
+  <p>After everything we’ve shared, I just want to ask you one thing…</p>
+  <h2>Will you be my Valentine? 🌹</h2>
+  <button onclick="yesClicked()">Yes 💖</button>
+  <button onclick="yesClicked()">Of course 🥰</button>
+  <div id="proposalEmoji"></div>
+  <button onclick="showQuiz()">Next 💞</button>
+</div>
+
+<!-- QUIZ -->
+<div id="quiz" class="box hide">
+  <h2>Our Little Love Quiz 💞</h2>
+
+  <div class="question">
+    <p>1. What made our bond special?</p>
+    <button onclick="celebrate(this)">Understanding & care ❤️</button>
+    <button onclick="wrong()">Just time pass</button>
+  </div>
+
+  <div class="question">
+    <p>2. How do I feel when I think of you?</p>
+    <button onclick="celebrate(this)">Peaceful & happy 🥰</button>
+    <button onclick="wrong()">Confused</button>
+  </div>
+
+  <div class="question">
+    <p>3. What do I value the most about you?</p>
+    <button onclick="celebrate(this)">Your heart 💖</button>
+    <button onclick="wrong()">Nothing special</button>
+  </div>
+
+  <div class="question">
+    <p>4. When do I miss you?</p>
+    <button onclick="celebrate(this)">Even without reason 💗</button>
+    <button onclick="wrong()">Only sometimes</button>
+  </div>
+
+  <!-- NEW QUESTION 5 -->
+  <div class="question">
+    <p>5. What makes me smile instantly?</p>
+    <button onclick="celebrate(this)">Thinking about you 😊</button>
+    <button onclick="wrong()">Nothing</button>
+  </div>
+
+  <!-- NEW QUESTION 6 -->
+  <div class="question">
+    <p>6. What do I want to say from my heart?</p>
+    <button onclick="celebrate(this)">I love you so much, Kannayya 💖</button>
+    <button onclick="wrong()">No words</button>
+  </div>
+
+  <div id="emojiBlast"></div>
+
+  <button onclick="showFinal()">Finish 💗</button>
+</div>
+
+<!-- FINAL -->
+<div id="final" class="box hide">
+  <h1>Happy Valentine’s Day 💘</h1>
+  <p>I love you so much, Kannayya 💖 quietly, deeply, honestly.</p>
+  <p>With you, love feels calm and life feels warmer.</p>
+  <p>No matter what the future brings, this feeling will always stay real.</p>
+  <h1 class="name">Arshad 💖</h1>
+  <p class="end">Always special to me 🌹</p>
+  <button onclick="restart()">Tap to Replay 🔁</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
